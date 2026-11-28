@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-11-28 02:48:32",
+    "updated_at": "2026-11-29 01:28:32",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -1545,15 +1545,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/879/663/87879663_1783930312550_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87879663",
             "found_at": "2026-07-14 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "Hebi",
-            "title": "Catalepsy",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/679/245/87679245_1779870421294_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87679245",
-            "found_at": "2026-06-02 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
