@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-11-29 01:28:32",
+    "updated_at": "2026-11-30 01:32:54",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -1630,15 +1630,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "LE SSERAFIM",
-            "title": "BOOMPALA (Champions Remix)",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/699/162/87699162_1780368692329_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87699162",
-            "found_at": "2026-06-03 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "Mamamoo",
             "title": "4WARD",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/700/556/87700556_1780390075897_1_140x140.JPG/dims/resize/Q_80,0",
@@ -1756,15 +1747,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "tripleS",
-            "title": "Baby Flower Japanese Version",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/660/786/87660786_1779453991763_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87660786",
-            "found_at": "2026-06-03 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "WOOAH",
             "title": "Wish With W : Vol.3",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/861/952/87861952_1783492299503_1_140x140.JPG/dims/resize/Q_80,0",
@@ -1824,15 +1806,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/840/250/87840250_1782983496836_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87840250",
             "found_at": "2026-07-12 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "Aooo",
-            "title": "Rooom",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/652/615/87652615_1779275808710_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87652615",
-            "found_at": "2026-06-03 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
