@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-11-30 01:32:54",
+    "updated_at": "2026-12-01 06:12:49",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -128,6 +128,22 @@
         ]
     },
     "songs": [
+        {
+            "artist": "Saebit",
+            "title": "피어라",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/502/781/88502781_1795686958196_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88502781",
+            "found_at": "2026-11-30 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "Taeyeon",
+            "title": "Unspecial - The 4th Album",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/517/457/88517457_1795761113697_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88517457",
+            "found_at": "2026-11-30 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "aespa",
             "title": "KISS N TELL (English Ver.)",
@@ -1626,15 +1642,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/826/522/87826522_1782721605743_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87826522",
             "found_at": "2026-06-30 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "Mamamoo",
-            "title": "4WARD",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/700/556/87700556_1780390075897_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87700556",
-            "found_at": "2026-06-04 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
