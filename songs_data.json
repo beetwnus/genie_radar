@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-01 06:12:49",
+    "updated_at": "2026-12-02 14:43:15",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -128,6 +128,38 @@
         ]
     },
     "songs": [
+        {
+            "artist": "AKMU",
+            "title": "손님",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/527/835/88527835_1796006512983_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88527835",
+            "found_at": "2026-12-01 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "siso",
+            "title": "어른스런 사랑 (웹툰 벙커의 낮 OST X siso(시소))",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/503/642/88503642_1795511230396_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88503642",
+            "found_at": "2026-12-01 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "Aooo",
+            "title": "Aooo Live Tour 'RINGRING' at Zepp Haneda TOKYO",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/467/837/88467837_1794829669844_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88467837",
+            "found_at": "2026-12-02 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "LiSA",
+            "title": "LiSA BEST -LOUD-",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/482/535/88482535_1795106862909_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88482535",
+            "found_at": "2026-12-02 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "Saebit",
             "title": "피어라",
