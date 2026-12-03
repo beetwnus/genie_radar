@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-02 14:43:15",
+    "updated_at": "2026-12-03 18:22:05",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -128,6 +128,30 @@
         ]
     },
     "songs": [
+        {
+            "artist": "Hebi",
+            "title": "우리들의 계절은",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/533/766/88533766_1796111243753_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88533766",
+            "found_at": "2026-12-02 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "LATENCY",
+            "title": "STUPID",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/540/221/88540221_1796196765747_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88540221",
+            "found_at": "2026-12-03 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "Seo Dahyun",
+            "title": "러브 와이파이 궁 OST Part.1",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/517/718/88517718_1795767116437_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88517718",
+            "found_at": "2026-12-02 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "AKMU",
             "title": "손님",
