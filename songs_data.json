@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-03 19:08:15",
+    "updated_at": "2026-12-04 16:46:30",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -128,6 +128,22 @@
         ]
     },
     "songs": [
+        {
+            "artist": "LE SSERAFIM",
+            "title": "Made My Night (Holiday Remix)",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/543/839/88543839_1796262391791_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88543839",
+            "found_at": "2026-12-04 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "Lisa",
+            "title": "Christmas Came Early",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/547/201/88547201_1796328991442_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88547201",
+            "found_at": "2026-12-03 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "Hebi",
             "title": "우리들의 계절은",
