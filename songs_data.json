@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-04 16:46:30",
+    "updated_at": "2026-12-05 01:50:56",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -1538,15 +1538,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "BABYMONSTER",
-            "title": "SUGAR HONEY ICE TEA",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/715/003/87715003_1780628491038_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87715003",
-            "found_at": "2026-06-08 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "Baek A Yeon",
             "title": "들어봐",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/815/147/87815147_1782436912768_1_140x140.JPG/dims/resize/Q_80,0",
@@ -1669,15 +1660,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/780/547/87780547_1781785605721_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87780547",
             "found_at": "2026-07-01 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "izna",
-            "title": "SET THE TEMPO",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/714/869/87714869_1780626721646_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87714869",
-            "found_at": "2026-06-08 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
@@ -1813,15 +1795,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/812/081/87812081_1782367891095_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87812081",
             "found_at": "2026-06-29 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "tripleS",
-            "title": "＜Baby Flower City Remixes＞",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/716/242/87716242_1780649502006_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87716242",
-            "found_at": "2026-06-08 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
@@ -1979,15 +1952,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "ReoNa",
-            "title": "CLUTCH!",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/670/160/87670160_1779704230516_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87670160",
-            "found_at": "2026-06-08 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "tuki.",
             "title": "The Third Planet",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/863/100/87863100_1783510903848_1_140x140.JPG/dims/resize/Q_80,0",
@@ -2074,15 +2038,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/707/194/87707194_1780916248869_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87707194",
             "found_at": "2026-06-26 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "Yuika",
-            "title": "Invisible Youth",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/718/977/87718977_1780881387496_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87718977",
-            "found_at": "2026-06-08 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
