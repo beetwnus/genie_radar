@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-07 01:45:49",
+    "updated_at": "2026-12-08 06:41:15",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -128,6 +128,30 @@
         ]
     },
     "songs": [
+        {
+            "artist": "JIHYO",
+            "title": "on my way",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/548/314/88548314_1796367157746_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88548314",
+            "found_at": "2026-12-07 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "Joy",
+            "title": "유일무이 로맨스 OST Part.4",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/477/004/88477004_1796191450133_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88477004",
+            "found_at": "2026-12-07 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "NMIXX",
+            "title": "Winter Special Album",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/548/945/88548945_1796360192754_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88548945",
+            "found_at": "2026-12-07 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "LiSA",
             "title": "LiVE is Smile Always 15 at KUROKO-kun Hall",
