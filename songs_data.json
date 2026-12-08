@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-08 06:41:15",
+    "updated_at": "2026-12-09 05:16:06",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -128,6 +128,22 @@
         ]
     },
     "songs": [
+        {
+            "artist": "NMIXX",
+            "title": "N=MIXX -Japanese ver.-",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/563/488/88563488_1796699601951_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88563488",
+            "found_at": "2026-12-09 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "ねぎ塩豚丼",
+            "title": "kiRoku",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/505/463/88505463_1795544524826_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88505463",
+            "found_at": "2026-12-09 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "JIHYO",
             "title": "on my way",
@@ -1629,15 +1645,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/906/990/87906990_1784526699588_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87906990",
             "found_at": "2026-07-21 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "Gyubin",
-            "title": "You Light Up My Life",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/669/973/87669973_1779701809748_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87669973",
-            "found_at": "2026-06-12 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
