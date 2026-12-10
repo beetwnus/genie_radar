@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-09 05:16:06",
+    "updated_at": "2026-12-10 08:00:43",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -128,6 +128,38 @@
         ]
     },
     "songs": [
+        {
+            "artist": "Ellui",
+            "title": "NPC",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/533/220/88533220_1796710017329_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88533220",
+            "found_at": "2026-12-09 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "Ai Tomioka",
+            "title": "君の名前は僕の運命(Kimi no Namae wa Boku no Unmei)",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/564/472/88564472_1796713907724_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88564472",
+            "found_at": "2026-12-09 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "ReoNa",
+            "title": "Anokoroshindeshimawanakuteyokatta",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/528/302/88528302_1796019097245_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88528302",
+            "found_at": "2026-12-10 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "TRiDENT",
+            "title": "Yeeet!",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/538/989/88538989_1796366689978_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88538989",
+            "found_at": "2026-12-09 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "NMIXX",
             "title": "N=MIXX -Japanese ver.-",
