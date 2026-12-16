@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-15 14:22:39",
+    "updated_at": "2026-12-16 12:15:35",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -128,6 +128,30 @@
         ]
     },
     "songs": [
+        {
+            "artist": "Ado",
+            "title": "La Gata Bajo La Lluvia",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/586/330/88586330_1797351692315_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88586330",
+            "found_at": "2026-12-16 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "aimyon",
+            "title": "Orange juice",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/585/371/88585371_1797144759163_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88585371",
+            "found_at": "2026-12-16 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "NEK!",
+            "title": "GOLD",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/564/099/88564099_1797302034419_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88564099",
+            "found_at": "2026-12-16 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "tuki.",
             "title": "ヘイセイレトロ",
