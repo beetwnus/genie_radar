@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-18 23:42:29",
+    "updated_at": "2026-12-19 22:57:49",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -1753,15 +1753,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "Hearts2Hearts",
-            "title": "Lemon Tang - The 2nd Mini Album",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/793/964/87793964_1782095127073_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87793964",
-            "found_at": "2026-06-22 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "Hebi",
             "title": "도굴왕 : 엔드라인 OST",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/879/663/87879663_1783930312550_1_140x140.JPG/dims/resize/Q_80,0",
@@ -2037,15 +2028,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/863/100/87863100_1783510903848_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87863100",
             "found_at": "2026-07-24 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "tuki.",
-            "title": "SOS",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/726/743/87726743_1780913606629_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87726743",
-            "found_at": "2026-06-22 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
