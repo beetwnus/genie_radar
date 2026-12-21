@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-20 23:11:08",
+    "updated_at": "2026-12-22 02:47:47",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -128,6 +128,14 @@
         ]
     },
     "songs": [
+        {
+            "artist": "ITZY",
+            "title": "ALL IN",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/622/612/88622612_1797817941464_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88622612",
+            "found_at": "2026-12-22 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "Baby DONT Cry",
             "title": "DAYBREAK",
@@ -1825,15 +1833,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "MRCH",
-            "title": "내일도 출근! OST Part.2",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/801/050/87801050_1782205382497_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87801050",
-            "found_at": "2026-06-24 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "QWER",
             "title": "To Be Continued",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/933/741/87933741_1784994399309_1_140x140.JPG/dims/resize/Q_80,0",
@@ -1942,15 +1941,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "BAND-MAID",
-            "title": "ENERGETIC",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/746/211/87746211_1782120257030_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87746211",
-            "found_at": "2026-06-24 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "chilldspot",
             "title": "Drama",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/800/968/87800968_1783410312261_1_140x140.JPG/dims/resize/Q_80,0",
@@ -2019,51 +2009,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/836/558/87836558_1782904368368_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87836558",
             "found_at": "2026-07-15 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "yama",
-            "title": "plate",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/820/610/87820610_1782540698095_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87820610",
-            "found_at": "2026-06-25 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "yama",
-            "title": "dehumidification",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/820/622/87820622_1782541060992_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87820622",
-            "found_at": "2026-06-25 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "yama",
-            "title": "palm tree",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/820/763/87820763_1782544298846_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87820763",
-            "found_at": "2026-06-25 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "yama",
-            "title": "common",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/821/633/87821633_1782557198156_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87821633",
-            "found_at": "2026-06-25 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "yama",
-            "title": "correction",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/821/644/87821644_1782557515389_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87821644",
-            "found_at": "2026-06-25 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
