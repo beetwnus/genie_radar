@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-23 00:36:23",
+    "updated_at": "2026-12-23 13:39:34",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -12,6 +12,7 @@
             "Billlie",
             "BLACKPINK",
             "BOL4",
+            "CHOHA",
             "Choi Yoo jung",
             "Chung Ha",
             "CLASSy",
@@ -128,6 +129,22 @@
         ]
     },
     "songs": [
+        {
+            "artist": "CHOHA",
+            "title": "이클립스",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/436/631/88436631_1794448038753_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88436631",
+            "found_at": "2026-11-13 00:00",
+            "is_tracked": true
+        },
+        {
+            "artist": "CHOHA",
+            "title": "해가 뜨는 곳으로",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/173/176/88173176_1789701255874_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88173176",
+            "found_at": "2026-09-23 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "Moonbyul",
             "title": "BDAY RECORD : 1222",
