@@ -109,7 +109,8 @@ TRACKED_ARTISTS = {
         "83405256": "OURBIRTHDAY",
         "83417687": "TUIDE",
         "82872375": "HITGS",
-        "83504263": "A2O LITE"
+        "83504263": "A2O LITE",
+        "83477433": "CHOHA"
         # ⚠️ 請在此處繼續加入
     },
     "JP": {
