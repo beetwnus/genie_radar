@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-25 00:16:34",
+    "updated_at": "2026-12-26 00:24:28",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -129,6 +129,14 @@
         ]
     },
     "songs": [
+        {
+            "artist": "tripleS",
+            "title": "＜Lit Pop＞",
+            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/088/631/881/88631881_1797993414541_1_140x140.JPG/dims/resize/Q_80,0",
+            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=88631881",
+            "found_at": "2026-12-25 00:00",
+            "is_tracked": true
+        },
         {
             "artist": "CLASSy",
             "title": "White Lullaby",
@@ -1755,15 +1763,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "Baek A Yeon",
-            "title": "들어봐",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/815/147/87815147_1782436912768_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87815147",
-            "found_at": "2026-06-29 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "BBGIRLS",
             "title": "BODY WAVE",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/889/264/87889264_1784109717982_1_140x140.JPG/dims/resize/Q_80,0",
@@ -1931,15 +1930,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/834/987/87834987_1782968764027_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87834987",
             "found_at": "2026-07-07 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "Taeyeon",
-            "title": "J-POP REMAKE Vol.1",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/812/081/87812081_1782367891095_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87812081",
-            "found_at": "2026-06-29 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
