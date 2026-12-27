@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-26 23:37:48",
+    "updated_at": "2026-12-27 23:59:54",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -1781,15 +1781,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "Choi Yoo jung",
-            "title": "Perfect Target",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/826/540/87826540_1782722206362_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87826540",
-            "found_at": "2026-06-30 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "fromis_9",
             "title": "Glow ME",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/906/990/87906990_1784526699588_1_140x140.JPG/dims/resize/Q_80,0",
@@ -1867,15 +1858,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/915/884/87915884_1785138801712_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87915884",
             "found_at": "2026-07-25 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "KyoungSeo",
-            "title": "슈퍼스타",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/826/522/87826522_1782721605743_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87826522",
-            "found_at": "2026-06-30 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
