@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-29 22:55:16",
+    "updated_at": "2026-12-30 01:03:40",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -1932,15 +1932,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "Ado",
-            "title": "Love me forever!",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/831/424/87831424_1783008990728_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87831424",
-            "found_at": "2026-07-03 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "Ai Tomioka",
             "title": "ジレンマ(dilemma)",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/857/082/87857082_1783410762065_1_140x140.JPG/dims/resize/Q_80,0",
@@ -2000,15 +1991,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/794/533/87794533_1782109010119_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87794533",
             "found_at": "2026-07-08 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "ReoNa",
-            "title": "Lv.1 Class: Human",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/795/178/87795178_1782119513089_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87795178",
-            "found_at": "2026-07-03 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
