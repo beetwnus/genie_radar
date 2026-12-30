@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-30 01:03:40",
+    "updated_at": "2026-12-31 04:01:01",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -1847,15 +1847,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/922/660/87922660_1784793410845_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87922660",
             "found_at": "2026-07-24 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "KISS OF LIFE",
-            "title": "BREAK IT",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/829/412/87829412_1782900245112_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87829412",
-            "found_at": "2026-07-04 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
