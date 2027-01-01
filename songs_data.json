@@ -1,5 +1,5 @@
 {
-    "updated_at": "2027-01-01 01:05:11",
+    "updated_at": "2027-01-02 01:14:32",
     "tracked_artists": {
         "KR": [
             "A2O LITE",
@@ -1815,15 +1815,6 @@
             "genre": "장르별 차트"
         },
         {
-            "artist": "i-dle",
-            "title": "We made",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/745/602/87745602_1783138959792_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87745602",
-            "found_at": "2026-07-06 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
             "artist": "ILLIT",
             "title": "I Got Your Back",
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/926/794/87926794_1784861614662_1_140x140.JPG/dims/resize/Q_80,0",
@@ -2009,15 +2000,6 @@
             "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/855/035/87855035_1783375342804_1_140x140.JPG/dims/resize/Q_80,0",
             "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87855035",
             "found_at": "2026-07-10 00:00",
-            "is_tracked": true,
-            "genre": "장르별 차트"
-        },
-        {
-            "artist": "ZUTOMAYO",
-            "title": "Fig Smoke",
-            "image": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/087/848/854/87848854_1783167990804_1_140x140.JPG/dims/resize/Q_80,0",
-            "link": "https://www.genie.co.kr/detail/albumInfo?axnm=87848854",
-            "found_at": "2026-07-06 00:00",
             "is_tracked": true,
             "genre": "장르별 차트"
         },
